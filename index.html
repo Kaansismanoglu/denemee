@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Küçük Web Sitesi</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="brand">
+          <span class="brand__logo">✨</span>
+          <span class="brand__name">Mini Studio</span>
+        </div>
+        <nav class="main-nav" aria-label="Ana Menü">
+          <a href="#hakkinda">Hakkında</a>
+          <a href="#hizmetler">Hizmetler</a>
+          <a href="#yorumlar">Yorumlar</a>
+          <a href="#iletisim">İletişim</a>
+        </nav>
+        <button class="cta-button" data-scroll="#iletisim">Teklif Al</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero__content">
+          <div>
+            <h1>Dijital dünyada iz bırakın.</h1>
+            <p>
+              Mini Studio, küçük işletmeler için modern ve etkili web
+              çözümleri sunar. Basit, şık ve hızlı sonuçlar.
+            </p>
+            <div class="hero__actions">
+              <button class="cta-button" data-scroll="#hizmetler">
+                Hizmetlerimizi Keşfedin
+              </button>
+              <button class="ghost-button" data-scroll="#iletisim">
+                Bize Ulaşın
+              </button>
+            </div>
+          </div>
+          <div class="hero__card">
+            <h2>Bir haftada yayına hazır!</h2>
+            <p>
+              Profesyonel tasarım, içerik düzenleme ve yayınlama desteği tek
+              pakette.
+            </p>
+            <ul>
+              <li>Mobil uyumlu tasarım</li>
+              <li>SEO temel ayarları</li>
+              <li>Bakım ve destek</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="hakkinda" class="section">
+        <div class="container split">
+          <div>
+            <h2>Küçük işletmeler için yaratıcı çözümler</h2>
+            <p>
+              Ekibimiz, işletmenizi dijital ortamda öne çıkaracak sade ve
+              etkileyici deneyimler tasarlamaya odaklanır. Her proje için
+              müşterilerimizle birebir çalışarak hedeflerinizi anlayıp, net
+              bir yol haritası hazırlarız.
+            </p>
+            <p>
+              Tasarımdan yayınlamaya kadar tüm süreçleri basitleştiriyor,
+              ihtiyacınız olan parçaları bir araya getiriyoruz.
+            </p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__value">120+</span>
+            <span class="stat-card__label">Mutlu Müşteri</span>
+            <span class="stat-card__value">7 gün</span>
+            <span class="stat-card__label">Önerilen teslim süresi</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="hizmetler" class="section section--muted">
+        <div class="container">
+          <h2>Birlikte neler yapabiliriz?</h2>
+          <div class="grid">
+            <article class="card">
+              <h3>Web Tasarım</h3>
+              <p>
+                Mobil uyumlu, hızlı ve kullanıcı odaklı web siteleri.
+                İşletmenize özel tasarımlar.
+              </p>
+            </article>
+            <article class="card">
+              <h3>İçerik Desteği</h3>
+              <p>
+                Siteniz için etkileyici metinler, görseller ve blog içerikleri
+                hazırlıyoruz.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Bakım ve Optimizasyon</h3>
+              <p>
+                Yayın sonrası güncellemeler, performans iyileştirme ve teknik
+                destek.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="yorumlar" class="section">
+        <div class="container">
+          <h2>Müşterilerimiz ne diyor?</h2>
+          <div class="grid grid--two">
+            <figure class="testimonial">
+              <blockquote>
+                “Markamızın yeni sitesi beklentimizin ötesinde. Süreç çok hızlı
+                ve şeffaf ilerledi.”
+              </blockquote>
+              <figcaption>
+                Selin K., butik kahve dükkanı sahibi
+              </figcaption>
+            </figure>
+            <figure class="testimonial">
+              <blockquote>
+                “Mini Studio sayesinde web sitemiz bir haftada hazır oldu ve
+                satışlarımız arttı.”
+              </blockquote>
+              <figcaption>
+                Emre D., yerel butik otel yöneticisi
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="iletisim" class="section section--accent">
+        <div class="container split">
+          <div>
+            <h2>Birlikte çalışmaya hazır mısınız?</h2>
+            <p>Formu doldurun, 24 saat içinde size dönüş yapalım.</p>
+          </div>
+          <form class="contact-form">
+            <label>
+              Adınız
+              <input type="text" name="name" placeholder="Örn. Ayşe Demir" />
+            </label>
+            <label>
+              E-posta
+              <input
+                type="email"
+                name="email"
+                placeholder="orneginiz@eposta.com"
+              />
+            </label>
+            <label>
+              Proje detayları
+              <textarea
+                name="message"
+                placeholder="Haydi projenizi anlatın..."
+                rows="3"
+              ></textarea>
+            </label>
+            <button type="submit" class="cta-button cta-button--wide">
+              Mesaj Gönder
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> Mini Studio. Tüm hakları saklıdır.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+          <a href="#" aria-label="Behance">Behance</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
